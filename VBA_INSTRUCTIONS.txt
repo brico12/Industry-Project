@@ -1,0 +1,17 @@
+' QuickBooks Excel Integration - VBA Macro Code
+' 
+' Instructions:
+' 1. Open your Excel file (Current Quoting Tool.xlsm)
+' 2. Press Alt+F11 to open VBA Editor
+' 3. Right-click on "ThisWorkbook" or insert a new Module
+' 4. Paste the code from excel_macro.vba into the module
+' 5. Save the workbook
+' 6. You can assign this macro to a button by:
+'    - Going to Developer tab > Insert > Button
+'    - Right-click the button > Assign Macro > Select "CreateQuickBooksEstimate"
+'
+' Alternative: Create a keyboard shortcut or add to Quick Access Toolbar
+'
+' IMPORTANT: Make sure Python is installed and the quickbooks_integration.py
+' script is in the same folder as your Excel file.
+
